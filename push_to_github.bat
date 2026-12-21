@@ -17,5 +17,5 @@ git add -A
 git commit -m "chore: initial VDK auto-promoter setup" >nul 2>&1
 git push -u origin main
 echo.
-echo Done! Ab GitHub Repo -> Settings -> Pages me /site folder deploy karo.
+echo Done! Ab GitHub Repo -> Settings -> Pages me Source: GitHub Actions select karo.
 pause

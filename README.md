@@ -34,9 +34,10 @@ Ye setup aapki **sabhi Play Store apps** (`https://play.google.com/store/apps/de
 
 ### Step 2: Free Website + RSS Feed chalu karo
 1. Repo → **Settings → Pages**
-2. Source me **Deploy from a branch** → branch `main` → folder `/site` (ya root) select karke Save karo.
-3. Ab aapka RSS feed live ho jayega:
-   `https://YOUR_USERNAME.github.io/vdk-auto-promoter/feed.xml`
+2. Source me **GitHub Actions** select karo.
+3. Ab aapki live website aur RSS feed automatically deploy ho jayegi:
+   - Website: `https://vedpadsala999.github.io/vdk-auto-promoter/`
+   - RSS Feed: `https://vedpadsala999.github.io/vdk-auto-promoter/feed.xml`
 
 ### Step 3: Saare Social Platforms Auto-Connect karo (FREE)
 GitHub Repo → **Settings → Secrets and variables → Actions → New repository secret**:
