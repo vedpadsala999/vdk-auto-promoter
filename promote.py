@@ -17,6 +17,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -31,6 +32,15 @@ FEED_FILE = SITE_DIR / "feed.xml"
 INDEX_FILE = SITE_DIR / "index.html"
 TODAY_MD = OUTPUT_DIR / "today_posts.md"
 HISTORY_FILE = OUTPUT_DIR / "history.json"
+
+
+def jpeg_image_url(icon_url: str) -> str:
+    """Convert Google Play CDN icon URL to 1080px JPEG (required by Instagram Graph API)."""
+    if not icon_url:
+        return ""
+    if "play-lh.googleusercontent.com" in icon_url:
+        return re.sub(r"=[^=]+$", "=s1080-rj", icon_url)
+    return icon_url
 
 
 def utm_link(app_id: str, source: str, medium: str = "social", campaign: str = "vdk_auto_promo") -> str:
@@ -98,6 +108,7 @@ def build_platform_payload(app: dict, dev_url: str) -> dict:
         "name": name,
         "category": app.get("category", "Android App"),
         "icon": app.get("icon", ""),
+        "image_jpg": jpeg_image_url(app.get("icon", "")),
         "hook": hook,
         "short_pitch": pitch,
         "hashtags": hashtags,
@@ -266,11 +277,12 @@ def update_rss_feed(data: dict, payload: dict, dry_run: bool) -> None:
 
     now = dt.datetime.now(dt.timezone.utc)
     entry = {
-        "guid": f"{payload['app_id']}-{now.strftime('%Y-%m-%d-%H')}",
+        "guid": f"{payload['app_id']}-{now.strftime('%Y-%m-%d')}",
         "title": f"{payload['name']} — {payload['category']}",
         "link": payload["links"]["rss"],
         "description": f"{payload['hook']} {payload['short_pitch']} {payload['hashtags']}",
-        "icon": payload["icon"],
+        "icon": payload["image_jpg"] or payload["icon"],
+        "icon_type": "image/jpeg" if payload["image_jpg"] else "image/png",
         "pub_date": format_datetime(now),
     }
 
@@ -293,7 +305,13 @@ def update_rss_feed(data: dict, payload: dict, dry_run: bool) -> None:
         ET.SubElement(item, "pubDate").text = item_data["pub_date"]
         ET.SubElement(item, "description").text = item_data["description"]
         if item_data.get("icon"):
-            ET.SubElement(item, "enclosure", url=item_data["icon"], type="image/png", length="0")
+            ET.SubElement(
+                item,
+                "enclosure",
+                url=item_data["icon"],
+                type=item_data.get("icon_type", "image/jpeg"),
+                length="0",
+            )
 
     tree = ET.ElementTree(rss)
     ET.indent(tree, space="  ")
