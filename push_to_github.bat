@@ -2,20 +2,23 @@
 title VDK Devlopers - Push to GitHub
 cd /d "%~dp0"
 echo.
-echo === VDK Auto Promoter: 1-Click GitHub Setup ===
+echo === VDK Auto Promoter: 1-Click GitHub Push ===
+echo Repo: https://github.com/vedpadsala999/vdk-auto-promoter.git
 echo.
-set /p REPO_URL=Apna GitHub Repo URL paste karo (e.g. https://github.com/username/vdk-auto-promoter.git): 
-if "%REPO_URL%"=="" (
-  echo URL empty hai. Cancel kar rahe hain.
+git push -u origin main
+if errorlevel 1 (
+  echo.
+  echo [!] Push fail hua. Check karo ki aapne GitHub login popup complete kiya hai.
   pause
   exit /b 1
 )
-git remote remove origin >nul 2>&1
-git remote add origin "%REPO_URL%"
-git branch -M main
-git add -A
-git commit -m "chore: initial VDK auto-promoter setup" >nul 2>&1
-git push -u origin main
 echo.
-echo Done! Ab GitHub Repo -> Settings -> Pages me Source: GitHub Actions select karo.
+echo Done! Saari files GitHub par upload ho gayi hain.
+echo Ab bas ye 1 click karo:
+echo   1. Kholo: https://github.com/vedpadsala999/vdk-auto-promoter/settings/pages
+echo   2. Source me "GitHub Actions" select karo.
+echo.
+echo Live Website: https://vedpadsala999.github.io/vdk-auto-promoter/
+echo Live RSS Feed: https://vedpadsala999.github.io/vdk-auto-promoter/feed.xml
+echo.
 pause
