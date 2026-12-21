@@ -1,0 +1,78 @@
+{
+  "developer_name": "VDK Devlopers",
+  "developer_url": "https://play.google.com/store/apps/developer?id=VDK+Devlopers",
+  "site_url": "https://YOUR_GITHUB_USERNAME.github.io/vdk-auto-promoter",
+  "rotation_index": 1,
+  "apps": [
+    {
+      "id": "com.smartcount.vdk",
+      "name": "SmartCount AI - Count Anything",
+      "category": "AI Utility",
+      "icon": "https://play-lh.googleusercontent.com/8RLNNF-jaspKmSfTkTy-wKs09Mb_VvJRNseeczU-VchKK40DQKAgEabnqFpj9lNarcZQ7QJIlVsVZPzlQsph=s0-br30",
+      "short_pitch": "Photo ya camera se kisi bhi cheez ko seconds me count karo — AI ke saath smart object counting!",
+      "hook": "Haath se ginti karke thak gaye? Bas photo click karo aur SmartCount AI seconds me count kar dega!",
+      "hashtags": "#SmartCountAI #AIApps #ObjectCounter #AndroidApps #ProductivityTools #FreeApp #VDKDevlopers",
+      "enabled": true
+    },
+    {
+      "id": "com.mr_market.vdk",
+      "name": "Mr.Market - Learn Stocks & MF",
+      "category": "Finance & Learning",
+      "icon": "https://play-lh.googleusercontent.com/FG0a2Bl8ZvfNCqusq5DZtnP1A3wCbgRFd53o428C1wcOGrSX2FG248sAzpGHefwH8dcp-X8Z4DxrFXTUjnGf4w=s0-br30",
+      "short_pitch": "Stock market aur Mutual Funds ko simple bhasha me seekho — beginners ke liye easy guide.",
+      "hook": "Stock market aur SIP samajhna ab mushkil nahi! Mr.Market ke saath basics se step-by-step seekho.",
+      "hashtags": "#MrMarket #StockMarketIndia #MutualFunds #FinanceLearning #InvestingForBeginners #AndroidApps #VDKDevlopers",
+      "enabled": true
+    },
+    {
+      "id": "com.moneydiary.vdk",
+      "name": "Money Diary – Income Expanse",
+      "category": "Personal Finance",
+      "icon": "https://play-lh.googleusercontent.com/L5V1HgkOxbQ9o4tqIQjkAvzRDOzLhsY_msaYry6cJowQGy5G_pM_OoPsIyaQ_enTBUJGU7RzHNAuEvBylRFyog=s0-br30",
+      "short_pitch": "Rozana ki income aur kharch ka hisaab ek jagah — simple digital money diary.",
+      "hook": "Mahine ke end me paisa kahan gaya? Money Diary me 5 second me daily income & expense track karo!",
+      "hashtags": "#MoneyDiary #ExpenseTracker #BudgetApp #PersonalFinance #MoneyManagement #FreeApp #VDKDevlopers",
+      "enabled": true
+    },
+    {
+      "id": "com.imagesearch.hd_vdk",
+      "name": "Image Search AI - Image Finder",
+      "category": "AI Utility",
+      "icon": "https://play-lh.googleusercontent.com/vizF4uiO9AiK_oyC09p-Z4FY__HR02cqx_TKdBDJbN3BZiij7Tji9iPxJT0JBUd-5W9MyetbgnrZWk72N_eyrQ=s0-br30",
+      "short_pitch": "HD images, wallpapers aur reference photos turant dhoondho AI-powered search ke saath.",
+      "hook": "Best HD images aur photos seconds me chahiye? Image Search AI try karo — fast & super easy!",
+      "hashtags": "#ImageSearchAI #ImageFinder #HDWallpapers #AIApps #AndroidTools #FreeApp #VDKDevlopers",
+      "enabled": true
+    },
+    {
+      "id": "com.wifitvremote.vdk",
+      "name": "Smart TV Remote - Universal",
+      "category": "Tools & Utility",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbXCILvI52rh20TmPRhH9cfyw7nRpiWZ0J9830ktK8NTNaMfNt97UktE1V4zqg3QV334x0PaHZhbcMdZ944cOm5EVKCS88=s0-br30",
+      "short_pitch": "Apne Android phone ko Smart TV ka universal WiFi remote banao — remote kho jaane ki tension khatam!",
+      "hook": "TV ka remote kho gaya ya battery khatam? Phone ko hi universal Smart TV Remote bana lo!",
+      "hashtags": "#SmartTVRemote #UniversalRemote #TVRemoteApp #AndroidUtility #TechHacks #FreeApp #VDKDevlopers",
+      "enabled": true
+    },
+    {
+      "id": "com.arrowmagic.random",
+      "name": "Arrow Magic - Random Levels",
+      "category": "Casual Puzzle Game",
+      "icon": "https://play-lh.googleusercontent.com/f6H8c8ulakeB54Az2jIGyLnBUbSWjbjmbaNx1SxRHbcn5tUhdf5S16beEj7kwMy7KgI75v_eki60ARZm_pu-=s0-br30",
+      "short_pitch": "Har baar naye random puzzle levels! Brain-teasing Arrow Magic game jo bore nahi hone dega.",
+      "hook": "Free time me kuch addictive khelna hai? Arrow Magic me har level random & fresh challenge hai!",
+      "hashtags": "#ArrowMagic #PuzzleGame #CasualGaming #BrainGames #AndroidGames #FreeGame #VDKDevlopers",
+      "enabled": true
+    },
+    {
+      "id": "com.numpad.slider",
+      "name": "Numpad - Slide Puzzle",
+      "category": "Brain Puzzle Game",
+      "icon": "https://play-lh.googleusercontent.com/nqrnkZMD0fzANLgu2LLpA8SwxWempbUnNShgoDp9xKDQc4CsFvWx1Fe13TK04B50GYg4HAtN3GDm4Oo9hvyDcw=s0-br30",
+      "short_pitch": "Classic number sliding puzzle — apna brain sharp karo aur best time beat karo!",
+      "hook": "Kitni jaldi solve kar sakte ho ye number slide puzzle? Numpad me apna record tod ke dikhao!",
+      "hashtags": "#NumpadPuzzle #SlidePuzzle #BrainTeaser #NumberGame #AndroidGames #FreeGame #VDKDevlopers",
+      "enabled": true
+    }
+  ]
+}
